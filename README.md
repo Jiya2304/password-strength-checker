@@ -18,9 +18,9 @@ A modern and interactive "Password Strength Checker" built using "Python" and "S
 
 ## 🛠️ Tech Stack
 
-- **Language:** Python
-- **Framework:** Streamlit
-- **Libraries:** re, random, string
+- Language:Python
+- Framework:Streamlit
+- Libraries: re, random, string
 
 ---
 
@@ -61,25 +61,25 @@ Password-Strength-Checker/
 
 ## ⚙️ Installation
 
-### 1. Clone the repository
+Clone the repository
 
 ```bash
-git clone https://github.com/your-username/password-strength-checker.git
+git clone https://github.com/Jiya2304/password-strength-checker.git
 ```
 
-### 2. Navigate to the project folder
+Navigate to the project directory
 
 ```bash
 cd password-strength-checker
 ```
 
-### 3. Install dependencies
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the application
+Run the application
 
 ```bash
 streamlit run app.py
