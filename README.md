@@ -3,7 +3,15 @@
 A modern and interactive "Password Strength Checker" built using "Python" and "Streamlit". This application evaluates password strength based on essential security criteria, provides real-time feedback, and generates secure passwords to help users create stronger credentials.
 
 ---
+## 🌐 Live Demo
 
+🔗 **Try the application here:**
+
+https://password-strength-checker-soevs2app4wtzaqkrcl2gwy.streamlit.app/
+
+## 📂 GitHub Repository
+
+https://github.com/Jiya2304/password-strength-checker
 ## 🚀 Features
 
 - 🔐 Analyze password strength
